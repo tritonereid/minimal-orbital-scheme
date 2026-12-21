@@ -34,3 +34,6 @@ $\overline{\mathcal O}_{\min}\cap\mathfrak n^{+}$ (2026).
 Communicated and edited by Boming Jia.
 
 [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
+
+This manuscript is dedicated to the public domain under
+[CC0 1.0 Universal](LICENSE).
